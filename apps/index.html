@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mimooza™ Learning Apps for Kids</title>
+<meta name="description" content="Gentle learning games with Mimooza™ the baby unicorn: math, reading and more for kids ages 2–10. Free to start, no ads, works offline.">
+<style>
+  :root { --ink:#3a2d5c; --soft:#6f6690; --accent:#8a63e6; --bg:#fbf7ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: "Nunito", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color:var(--ink); background:linear-gradient(180deg,#f6efff 0%,#fff7fb 100%); }
+  main { max-width:560px; margin:0 auto; padding:28px 18px 48px; }
+  h1 { font-size:1.7rem; text-align:center; margin:4px 0 6px; }
+  .tag { text-align:center; color:var(--soft); margin:0 0 22px; }
+  .app { display:flex; gap:14px; align-items:center; background:#fff; border-radius:18px; padding:14px; margin:0 0 14px; box-shadow:0 3px 14px rgba(90,60,160,.10); }
+  .app img { width:84px; height:84px; border-radius:20px; flex:none; }
+  .app h2 { font-size:1.1rem; margin:0 0 2px; }
+  .app p { margin:0 0 10px; color:var(--soft); font-size:.95rem; }
+  .btns { display:flex; gap:8px; flex-wrap:wrap; }
+  .btn { display:inline-block; text-decoration:none; font-weight:700; font-size:.9rem; padding:8px 14px; border-radius:999px; background:var(--accent); color:#fff; }
+  .btn.soon { background:#ece6f8; color:var(--soft); pointer-events:none; }
+  .facts { text-align:center; color:var(--soft); font-size:.92rem; margin:18px 0 0; line-height:1.7; }
+  footer { text-align:center; color:var(--soft); font-size:.8rem; margin-top:26px; }
+  footer a { color:var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Learn and play with Mimooza™</h1>
+  <p class="tag">Gentle learning games for kids, made by Mimooza Kids™</p>
+
+  <div class="app">
+    <img src="math.png" alt="MIMOOZA MATH app icon">
+    <div>
+      <h2>MIMOOZA MATH</h2>
+      <p>Counting, adding, subtracting and times tables. Ages 2–10.</p>
+      <div class="btns">
+        <a class="btn" data-pkg="com.mimoozakids.mathlearning" href="https://play.google.com/store/apps/details?id=com.mimoozakids.mathlearning">Google Play</a>
+        <span class="btn soon">App Store: coming soon</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="app">
+    <img src="abc.png" alt="Mimooza ABC app icon">
+    <div>
+      <h2>Mimooza ABC: Learn to Read</h2>
+      <p>Letters, phonics, first words and tracing. Ages 2–7.</p>
+      <div class="btns">
+        <a class="btn" data-pkg="com.mimoozakids.abclearning" href="https://play.google.com/store/apps/details?id=com.mimoozakids.abclearning">Google Play</a>
+        <span class="btn soon">App Store: coming soon</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="app">
+    <img src="world.png" alt="Mimooza World app icon">
+    <div>
+      <h2>Mimooza World</h2>
+      <p>Colors, shapes, ABC, counting, stories and lullabies. Ages 2–10.</p>
+      <div class="btns">
+        <a class="btn" data-pkg="com.mimoozakids.world" href="https://play.google.com/store/apps/details?id=com.mimoozakids.world">Google Play</a>
+        <span class="btn soon">App Store: coming soon</span>
+      </div>
+    </div>
+  </div>
+
+  <p class="facts">Free to start · No ads · No data collected · Works offline<br>Purchases are made by a grown-up, behind a parent check.</p>
+
+  <footer>
+    For parents and teachers. Questions: <a href="mailto:mimoozakids@gmail.com">mimoozakids@gmail.com</a><br>
+    Privacy policies: <a href="https://moshelisha15021979-cloud.github.io/mimooza-math-privacy/">MATH</a> · <a href="../abc/">ABC</a> · <a href="../">World</a><br>© 2026 Mimooza Kids™
+  </footer>
+</main>
+<script>
+  // Tells Google Play where a visit came from (book, youtube...), so the Play Console shows which promotion works.
+  try {
+    var from = (new URLSearchParams(location.search).get('from') || 'apps_page').replace(/[^a-z0-9_-]/gi, '').slice(0, 30);
+    document.querySelectorAll('a[data-pkg]').forEach(function (a) {
+      a.href = 'https://play.google.com/store/apps/details?id=' + a.dataset.pkg +
+        '&referrer=' + encodeURIComponent('utm_source=' + from + '&utm_medium=mimooza_apps_page');
+    });
+  } catch (e) {}
+</script>
+</body>
+</html>
